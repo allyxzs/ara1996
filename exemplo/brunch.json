@@ -1,0 +1,6 @@
+{
+  "guests": 6,
+  "menu": "cooked_breakfast",
+  "eggs_per_guest": 2,
+  "coffee_cups_per_guest": 1.5
+}
